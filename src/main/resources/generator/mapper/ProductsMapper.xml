@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.system.mapper.ProductsMapper">
+
+    <resultMap id="BaseResultMap" type="com.example.system.domain.Products">
+            <id property="product_id" column="product_id" jdbcType="BIGINT"/>
+            <result property="shop_name" column="shop_name" jdbcType="VARCHAR"/>
+            <result property="product_name" column="product_name" jdbcType="VARCHAR"/>
+            <result property="price" column="price" jdbcType="VARCHAR"/>
+            <result property="product_desc" column="product_desc" jdbcType="VARCHAR"/>
+            <result property="category_id" column="category_id" jdbcType="BIGINT"/>
+            <result property="create_time" column="create_time" jdbcType="TIMESTAMP"/>
+            <result property="update_time" column="update_time" jdbcType="TIMESTAMP"/>
+            <result property="del_flag" column="del_flag" jdbcType="INTEGER"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        product_id,shop_name,product_name,price,product_desc,category_id,
+        create_time,update_time,del_flag
+    </sql>
+</mapper>
