@@ -1,7 +1,7 @@
 package com.example.system.service.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.example.system.entity.Category;
+import com.example.system.domain.Category;
 import com.example.system.mapper.CategoryMapper;
 import com.example.system.service.CategoryService;
 

@@ -1,7 +1,7 @@
 package com.example.system.service.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.example.system.entity.Products;
+import com.example.system.domain.Products;
 import com.example.system.mapper.ProductsMapper;
 import com.example.system.service.ProductsService;
 import org.springframework.stereotype.Service;

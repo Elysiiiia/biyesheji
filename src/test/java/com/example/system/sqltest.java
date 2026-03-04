@@ -1,8 +1,7 @@
 package com.example.system;
 
+import com.example.system.domain.User;
 import com.example.system.mapper.CommentsMapper;
-import com.example.system.mapper.UserMapper;
-import com.example.system.entity.User;
 import com.example.system.service.UserService;
 import jakarta.annotation.Resource;
 import org.junit.jupiter.api.Test;
@@ -29,7 +28,7 @@ public class sqltest {
     @Test
     void sqlDelete(){
         User user = new User();
-        user.setUserId(3);
+        user.setUserId(3L);
         userService.removeById(user.getUserId());
     }
     

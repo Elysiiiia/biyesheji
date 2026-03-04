@@ -1,7 +1,7 @@
 package com.example.system.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.example.system.entity.Products;
+import com.example.system.domain.Products;
 import org.apache.ibatis.annotations.Mapper;
 
 /**
