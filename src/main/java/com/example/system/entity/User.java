@@ -17,6 +17,10 @@ public class User {
 
     private String userName;
 
+    private String account;
+
+    private String password;
+
     private String avatarUrl;
 
     private String userProfile;

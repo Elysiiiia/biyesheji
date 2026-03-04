@@ -21,8 +21,16 @@ public class sqltest {
         User user = new User();
         user.setUserName("test");
         user.setAvatarUrl("avatar");
-
+        user.setAccount("account");
+        user.setPassword("password");
         userService.save(user);
+    }
+
+    @Test
+    void sqlDelete(){
+        User user = new User();
+        user.setUserId(3);
+        userService.removeById(user.getUserId());
     }
     
 }

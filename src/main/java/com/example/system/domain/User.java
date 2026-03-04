@@ -5,60 +5,151 @@ import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
+import lombok.Getter;
 
-import java.io.Serializable;
 import java.util.Date;
 
 /**
  * 用户信息表
  * @TableName user
  */
-@TableName(value ="user")
 @Data
-public class User implements Serializable {
+@TableName(value ="user")
+public class User {
+    /**
+     * 用户主键ID
+     * -- GETTER --
+     *  用户主键ID
+
+     */
+    @TableId(type = IdType.AUTO)
+    private Long userId;
+
+    /**
+     * 用户账号
+     * -- GETTER --
+     *  用户账号
+
+     */
+    private String account;
+
+    /**
+     * 用户密码
+     * -- GETTER --
+     *  用户密码
+
+     */
+    private String password;
+
+    /**
+     * 用户名称
+     * -- GETTER --
+     *  用户名称
+
+     */
+    private String userName;
+
+    /**
+     * 用户头像
+     * -- GETTER --
+     *  用户头像
+
+     */
+    private String avatarUrl;
+
+    /**
+     * 用户简介
+     * -- GETTER --
+     *  用户简介
+
+     */
+    private String userProfile;
+
+    /**
+     * 创建时间
+     * -- GETTER --
+     *  创建时间
+
+     */
+    private Date createTime;
+
+    /**
+     * 更新时间
+     * -- GETTER --
+     *  更新时间
+
+     */
+    private Date updateTime;
+
+    /**
+     * 是否删除
+     * -- GETTER --
+     *  是否删除
+
+     */
+    private Integer delFlag;
+
     /**
      * 用户主键ID
      */
-    @TableId(value = "user_id", type = IdType.AUTO)
-    private Long user_id;
+    public void setUserId(Long userId) {
+        this.userId = userId;
+    }
+
+    /**
+     * 用户账号
+     */
+    public void setAccount(String account) {
+        this.account = account;
+    }
+
+    /**
+     * 用户密码
+     */
+    public void setPassword(String password) {
+        this.password = password;
+    }
 
     /**
      * 用户名称
      */
-    @TableField(value = "user_name")
-    private String user_name;
+    public void setUserName(String userName) {
+        this.userName = userName;
+    }
 
     /**
      * 用户头像
      */
-    @TableField(value = "avatar_url")
-    private String avatar_url;
+    public void setAvatarUrl(String avatarUrl) {
+        this.avatarUrl = avatarUrl;
+    }
 
     /**
      * 用户简介
      */
-    @TableField(value = "user_profile")
-    private String user_profile;
+    public void setUserProfile(String userProfile) {
+        this.userProfile = userProfile;
+    }
 
     /**
      * 创建时间
      */
-    @TableField(value = "create_time")
-    private Date create_time;
+    public void setCreateTime(Date createTime) {
+        this.createTime = createTime;
+    }
 
     /**
      * 更新时间
      */
-    @TableField(value = "update_time")
-    private Date update_time;
+    public void setUpdateTime(Date updateTime) {
+        this.updateTime = updateTime;
+    }
 
     /**
      * 是否删除
      */
-    @TableField(value = "del_flag")
-    private Integer del_flag;
-
-    @TableField(exist = false)
-    private static final long serialVersionUID = 1L;
+    public void setDelFlag(Integer delFlag) {
+        this.delFlag = delFlag;
+    }
 
 }
